@@ -1,8 +1,8 @@
-# github.com/aaronland/go-ucd/v13 v13.0.0
-## explicit
-github.com/aaronland/go-ucd/v13
-github.com/aaronland/go-ucd/v13/unicodedata
-github.com/aaronland/go-ucd/v13/unihan
-# github.com/whosonfirst/go-sanitize v0.1.0
-## explicit
+# github.com/aaronland/go-ucd/v17 v17.0.1
+## explicit; go 1.27.2
+github.com/aaronland/go-ucd/v17
+github.com/aaronland/go-ucd/v17/unicodedata
+github.com/aaronland/go-ucd/v17/unihan
+# github.com/whosonfirst/go-sanitize v1.0.0
+## explicit; go 1.12
 github.com/whosonfirst/go-sanitize

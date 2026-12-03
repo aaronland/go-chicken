@@ -1,9 +1,11 @@
+//go:build wasmjs
 package main
 
 import (
-	"github.com/aaronland/go-chicken"
 	"log"
 	"syscall/js"
+
+	"github.com/aaronland/go-chicken"	
 )
 
 var chicken_func js.Func

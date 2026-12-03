@@ -4,8 +4,9 @@ import (
 	"bufio"
 	"flag"
 	"fmt"
-	"github.com/aaronland/go-chicken"
 	"os"
+
+	"github.com/aaronland/go-chicken"	
 )
 
 func main() {

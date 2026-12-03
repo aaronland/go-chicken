@@ -3,12 +3,13 @@ package main
 import (
 	"flag"
 	"fmt"
-	"github.com/aaronland/go-chicken"
-	"github.com/whosonfirst/go-sanitize"
-	"io/ioutil"
+	"io"
 	"log"
 	"net/http"
 	"os"
+
+	"github.com/aaronland/go-chicken"
+	"github.com/whosonfirst/go-sanitize"	
 )
 
 func main() {
@@ -51,7 +52,7 @@ func main() {
 			return
 		}
 
-		body, err := ioutil.ReadAll(req.Body)
+		body, err := io.ReadAll(req.Body)
 
 		if err != nil {
 			http.Error(rsp, err.Error(), http.StatusInternalServerError)
